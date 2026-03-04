@@ -1,0 +1,28 @@
+{
+  "id": "skillpack",
+  "name": "Skillpack",
+  "description": "Search, convert, and install agentskills from Skillpack into OpenClaw.",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "apiUrl": {
+        "type": "string",
+        "default": "http://localhost:8080"
+      },
+      "apiKey": {
+        "type": "string"
+      }
+    }
+  },
+  "uiHints": {
+    "apiUrl": {
+      "label": "Skillpack URL",
+      "placeholder": "http://localhost:8080"
+    },
+    "apiKey": {
+      "label": "API Key (optional — for premium features)",
+      "sensitive": true
+    }
+  }
+}

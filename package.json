@@ -1,0 +1,30 @@
+{
+  "name": "@opsdeck/skillpack",
+  "version": "0.1.0",
+  "description": "Skillpack plugin for OpenClaw — search, install, and build agents",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist", "skills", "openclaw.plugin.json"],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "openclaw": {
+    "extensions": ["./dist/index.js"],
+    "install": {
+      "npmSpec": "@opsdeck/skillpack",
+      "defaultChoice": "npm"
+    }
+  },
+  "keywords": ["openclaw", "openclaw-plugin", "agentskills", "skillpack"],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^2.0.0"
+  }
+}
